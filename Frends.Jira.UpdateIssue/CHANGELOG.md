@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] - 2026-12-01
+### Added
+- Added metadata file `FrendsTaskMetadata.json` to the package.
+
 ## [2.0.0] - 2026-10-21
 ### Changed
 - Task now targets .NET 8.
